@@ -6,12 +6,15 @@ namespace WpfApp2;
 
 public class WidthToVisibilityConverter : IValueConverter
 {
-    // Text sichtbar, wenn Breite >= Schwellwert (ConverterParameter)
+    // Text is visible, if width >= threshold (ConverterParameter)
     public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
     {
         double width = (double)value;
-        double threshold = double.Parse(parameter.ToString(), CultureInfo.InvariantCulture);
-        return width >= threshold ? Visibility.Visible : Visibility.Collapsed;
+        if(parameter != null && double.TryParse(parameter.ToString(), out double threshold))
+        {
+            return width >= threshold ? Visibility.Visible : Visibility.Collapsed;
+        }
+        return Visibility.Collapsed;
     }
 
     public object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)

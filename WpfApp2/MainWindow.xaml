@@ -24,16 +24,16 @@
                     </Grid.RowDefinitions>
                     <DockPanel Grid.Row="2" Grid.Column="0" Grid.RowSpan="2" 
                                FlowDirection="LeftToRight">
-                        <TextBox  Margin="5" Width="140" Text="This is the second filter" />
-                        <CheckBox Margin="5" Content="CB 3" />
-                        <CheckBox Margin="5" Content="CB 4" />
+                        <TextBox  Margin="5" Width="140" Text="This is a filter" />
+                        <CheckBox Margin="5" Content="CB 1" />
+                        <CheckBox Margin="5" Content="CB 2" />
                     </DockPanel>
                     <DockPanel Grid.Row="2" Grid.Column="1" Grid.RowSpan="2" 
                                FlowDirection="RightToLeft">
-                        <Button VerticalAlignment="Top" Width="100" Margin="5" Content="Button 1" />
-                        <Button Width="100" Height="20" Margin="5" Content="Button 2" />
-                        <Button Width="100" Height="20" Margin="5" Content="Button 3" />
-                        <Button Width="100" Height="20" Margin="5" Content="Button 4" />
+                        <Button VerticalAlignment="Top" Width="100" Margin="5" Content="Create" />
+                        <Button Width="100" Height="20" Margin="5" Content="Delete" />
+                        <Button Width="100" Height="20" Margin="5" Content="Export" />
+                        <Button Width="100" Height="20" Margin="5" Content="Import" />
                     </DockPanel>
 
                 </Grid>
@@ -50,19 +50,19 @@
                     </Grid.RowDefinitions>
 
                     <WrapPanel Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" FlowDirection="LeftToRight">
-                        <TextBox  Margin="5" Width="140" Text="This is the first filter" />
-                        <CheckBox Margin="5" Content="CB 1" />
-                        <CheckBox Margin="5" Content="CB 2" />
+                        <TextBox  Margin="5" Width="140" Text="This is a filter" />
+                        <CheckBox Margin="5" Content="CB 3" />
+                        <CheckBox Margin="5" Content="CB 4" />
                     </WrapPanel>
                     <WrapPanel Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" FlowDirection="RightToLeft">
-                        <Button Content="Button 1" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
-                        <Button Content="Button 2" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
-                        <Button Content="Button 3" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
-                        <Button Content="Button 4" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
+                        <Button Content="Create" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
+                        <Button Content="Delete" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
+                        <Button Content="Export" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
+                        <Button Content="Import" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
                     </WrapPanel>
                 </Grid>
             </TabItem>
-            
+
             <TabItem Header="WrapPanels with button-images">
                 <Grid>
                     <Grid.ColumnDefinitions>
@@ -75,16 +75,16 @@
                     </Grid.RowDefinitions>
 
                     <WrapPanel Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" FlowDirection="LeftToRight">
-                        <TextBox  Margin="5" Width="140" Text="This is the first filter" />
-                        <CheckBox Margin="5" Content="CB 1" />
-                        <CheckBox Margin="5" Content="CB 2" />
+                        <TextBox  Margin="5" Width="140" Text="This is a filter" />
+                        <CheckBox Margin="5" Content="CB 5" />
+                        <CheckBox Margin="5" Content="CB 6" />
                     </WrapPanel>
                     <WrapPanel Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" FlowDirection="RightToLeft">
                         <Button Margin="5" Padding="8,4">
                             <StackPanel Orientation="Horizontal">
                                 <Image Source="/Images/add_32.png" Width="16" Height="16"
                                        RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Add" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <TextBlock Text="Create" Margin="6,0,0,0" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                         <Button Margin="5" Padding="8,4">
@@ -111,7 +111,7 @@
                     </WrapPanel>
                 </Grid>
             </TabItem>
-            
+
             <TabItem Header="WrapPanel hide button text when narrow">
                 <Grid>
                     <Grid.ColumnDefinitions>
@@ -124,26 +124,26 @@
                     </Grid.RowDefinitions>
 
                     <WrapPanel Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" FlowDirection="LeftToRight">
-                        <TextBox  Margin="5" Width="140" Text="This is the first filter" />
-                        <CheckBox Margin="5" Content="CB 1" />
-                        <CheckBox Margin="5" Content="CB 2" />
+                        <TextBox  Margin="5" Width="140" Text="This is a filter" />
+                        <CheckBox Margin="5" Content="CB 7" />
+                        <CheckBox Margin="5" Content="CB 8" />
                     </WrapPanel>
                     <WrapPanel Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" FlowDirection="RightToLeft">
                         <Button Margin="5" Padding="8,4"
-                                ToolTip="Daten erstellen">
+                                ToolTip="Create data">
                             <StackPanel Orientation="Horizontal">
                                 <Image Source="/Images/add_32.png" Width="16" Height="16"
                                        RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Add" Margin="6,0,0,0" VerticalAlignment="Center" 
+                                <TextBlock Text="Create" Margin="6,0,0,0" VerticalAlignment="Center" 
                                            Visibility="{Binding ActualWidth, ElementName=Root,
                                     Converter={StaticResource WidthToVis},
                                     ConverterParameter=600}"/>
-                                
+
                             </StackPanel>
                         </Button>
                         <Button Margin="5" Padding="8,4">
                             <StackPanel Orientation="Horizontal" 
-                                        ToolTip="Daten löschen">
+                                        ToolTip="Delete data">
                                 <Image Source="/Images/delete_32.png" Width="16" Height="16"
                                        RenderOptions.BitmapScalingMode="HighQuality"/>
                                 <TextBlock Text="Delete" Margin="6,0,0,0" VerticalAlignment="Center"
@@ -152,7 +152,7 @@
                                     ConverterParameter=600}"/>
                             </StackPanel>
                         </Button>
-                        <Button Margin="5" Padding="8,4" ToolTip="Daten exportieren">
+                        <Button Margin="5" Padding="8,4" ToolTip="Export data">
                             <StackPanel Orientation="Horizontal">
                                 <Image Source="/Images/export_32.png" Width="16" Height="16"
                                        RenderOptions.BitmapScalingMode="HighQuality"/>
@@ -163,7 +163,7 @@
                             </StackPanel>
                         </Button>
                         <Button Margin="5" Padding="8,4" 
-                                ToolTip="Daten importieren">
+                                ToolTip="Import data">
                             <StackPanel Orientation="Horizontal">
                                 <Image Source="/Images/import_32.png" Width="16" Height="16"
                                        RenderOptions.BitmapScalingMode="HighQuality"/>
@@ -174,17 +174,8 @@
                             </StackPanel>
                         </Button>
                     </WrapPanel>
-
-                    
                 </Grid>
-
-
             </TabItem>
         </TabControl>
-        
-        
-
-
-
     </Grid>
 </Window>
