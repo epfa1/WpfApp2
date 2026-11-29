@@ -161,18 +161,11 @@
 
             <TabItem Header="AdaptiveToolbarPanel move buttons I">
                 <local:AdaptiveToolbarPanel Margin="6" VerticalAlignment="Top" Spacing="6">
-                    <!-- Left section: minimum width at which wrapping begins -->
-                    <Grid MinWidth="300">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*" MinWidth="120"/>
-                            <ColumnDefinition Width="Auto"/>
-                        </Grid.ColumnDefinitions>
-                        <StackPanel Orientation="Horizontal">
-                            <TextBox Text="This is a filter" Style="{StaticResource ToolbarTextBox}"/>
-                            <CheckBox Content="Option A" Style="{StaticResource ToolbarCheckBox}"/>
-                            <CheckBox Content="Option B" Style="{StaticResource ToolbarCheckBox}"/>
-                        </StackPanel>
-                    </Grid>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox Text="This is a filter" Style="{StaticResource ToolbarTextBox}"/>
+                        <CheckBox Content="Option A" Style="{StaticResource ToolbarCheckBox}"/>
+                        <CheckBox Content="Option B" Style="{StaticResource ToolbarCheckBox}"/>
+                    </StackPanel>
                     <StackPanel Orientation="Horizontal" FlowDirection="RightToLeft">
                         <Button Style="{StaticResource ToolbarButton}" ToolTip="Create data">
                             <StackPanel Orientation="Horizontal">
