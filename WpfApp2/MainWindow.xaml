@@ -40,32 +40,7 @@
                 </Grid>
             </TabItem>
             
-            <TabItem Header="WrapPanels">
-                <Grid>
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="300*" />
-                        <ColumnDefinition Width="500*" />
-                    </Grid.ColumnDefinitions>
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="Auto" />
-                    </Grid.RowDefinitions>
-
-                    <WrapPanel Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" FlowDirection="LeftToRight">
-                        <TextBox  Margin="5" Width="140" Text="This is a filter" />
-                        <CheckBox Margin="5" Content="CB 3" />
-                        <CheckBox Margin="5" Content="CB 4" />
-                    </WrapPanel>
-                    <WrapPanel Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" FlowDirection="RightToLeft">
-                        <Button Content="Create" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
-                        <Button Content="Delete" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
-                        <Button Content="Export" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
-                        <Button Content="Import" Margin="5" Height="20" Width="100" FlowDirection="RightToLeft"/>
-                    </WrapPanel>
-                </Grid>
-            </TabItem>
-
-            <TabItem Header="WrapPanels with button-images">
+            <TabItem Header="WrapPanel">
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="300*" />
@@ -185,135 +160,7 @@
                 </Grid>
             </TabItem>
             
-            <TabItem Header="StackPanel">
-                <Grid>
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="*" MinWidth="140"/>
-                        <!-- TextBox -->
-                        <ColumnDefinition Width="Auto"/>
-                        <!-- CheckBoxes -->
-                        <ColumnDefinition Width="Auto"/>
-                        <!-- Buttons -->
-                    </Grid.ColumnDefinitions>
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="Auto" />
-                    </Grid.RowDefinitions>
-                    <TextBox Grid.Column="0" Width="140" Margin="5"
-                             VerticalAlignment="Center" HorizontalAlignment="Left" 
-                             Text="This is a filter" />
-
-                    <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="8,0">
-                        <CheckBox Content="Option A" VerticalAlignment="Center" Margin="0,0,8,0"/>
-                        <CheckBox Content="Option B" VerticalAlignment="Center"/>
-                    </StackPanel>
-
-                    <StackPanel Grid.Column="2" Orientation="Horizontal">
-                        <Button MinWidth="75" Margin="0,0,4,0" Padding="8,4">
-                            <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/create_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Create" Margin="6,0,0,0"  VerticalAlignment="Center"/>
-                            </StackPanel>
-                        </Button>
-                        
-                        <Button Margin="0,0,4,0" MinWidth="75" Padding="8,4">
-                            <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/delete_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Delete" Margin="6,0,0,0" VerticalAlignment="Center"/>
-                            </StackPanel>
-                        </Button>
-
-                        <Button MinWidth="75" Margin="0,0,4,0" Padding="8,4">
-                            <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/export_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Export" Margin="6,0,0,0" VerticalAlignment="Center"/>
-                            </StackPanel>
-                        </Button>
-
-                        <Button Margin="0,0,4,0" MinWidth="75" Padding="8,4">
-                            <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/import_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Import" Margin="6,0,0,0" VerticalAlignment="Center"/>
-                            </StackPanel>
-                        </Button>
-                    </StackPanel>
-                </Grid>
-            </TabItem>
-
-            <TabItem Header="StackPanel 2">
-                <Grid x:Name="ToolbarGrid" Margin="6" VerticalAlignment="Top"
-          SizeChanged="ToolbarGrid_SizeChanged">
-                    <Grid.Resources>
-                        <Style TargetType="Button">
-                            <Setter Property="MinWidth" Value="80"/>
-                            <Setter Property="Padding"  Value="8,3"/>
-                            <Setter Property="Margin"   Value="6,0,0,0"/>
-                        </Style>
-                        <Style x:Key="BtnIcon" TargetType="Image">
-                            <Setter Property="Width" Value="16"/>
-                            <Setter Property="Height" Value="16"/>
-                            <Setter Property="Margin" Value="0,0,6,0"/>
-                            <Setter Property="RenderOptions.BitmapScalingMode" Value="HighQuality"/>
-                        </Style>
-                    </Grid.Resources>
-
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="*" MinWidth="140"/>
-                        <ColumnDefinition Width="Auto"/>
-                        <ColumnDefinition Width="Auto"/>
-                    </Grid.ColumnDefinitions>
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto"/>
-                        <RowDefinition Height="Auto"/>
-                    </Grid.RowDefinitions>
-
-                    <TextBox x:Name="FilterBox" Grid.Column="0"
-                             VerticalContentAlignment="Center" Text="This is a filter"/>
-
-                    <StackPanel x:Name="CheckPanel" Grid.Column="1"
-                                Orientation="Horizontal" Margin="12,0,6,0">
-                        <CheckBox Content="Option A" VerticalAlignment="Center" Margin="0,0,12,0"/>
-                        <CheckBox Content="Option B" VerticalAlignment="Center"/>
-                    </StackPanel>
-
-                    <StackPanel x:Name="ButtonPanel" Grid.Column="2" Orientation="Horizontal">
-                        <Button>
-                            <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/create_32.png" Style="{StaticResource BtnIcon}"/>
-                                <TextBlock Text="Create" VerticalAlignment="Center"/>
-                            </StackPanel>
-                        </Button>
-
-                        <Button>
-                            <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/delete_32.png" Style="{StaticResource BtnIcon}"/>
-                                <TextBlock Text="Delete" Margin="6,0,0,0" VerticalAlignment="Center"/>
-                            </StackPanel>
-                        </Button>
-
-                        <Button >
-                            <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/export_32.png" Style="{StaticResource BtnIcon}"/>
-                                <TextBlock Text="Export" Margin="6,0,0,0" VerticalAlignment="Center"/>
-                            </StackPanel>
-                        </Button>
-
-                        <Button >
-                            <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/import_32.png" Style="{StaticResource BtnIcon}"/>
-                                <TextBlock Text="Import" Margin="6,0,0,0" VerticalAlignment="Center"/>
-                            </StackPanel>
-                        </Button>
-                        <!-- Delete, Export, and Import are analogous -->
-                    </StackPanel>
-                </Grid>
-            </TabItem>
-
-            <TabItem Header="StackPanel 3">
+            <TabItem Header="StackPanel move buttons I">
                 <local:AdaptiveToolbarPanel Margin="6" VerticalAlignment="Top" Spacing="6">
 
                     <!-- Left section: minimum width at which wrapping begins -->
@@ -382,65 +229,7 @@
                 </local:AdaptiveToolbarPanel>
             </TabItem>
 
-            <TabItem Header="StackPanel 4">
-                <local:AdaptiveToolbarPanel Margin="6" VerticalAlignment="Top"
-                                            Spacing="6" ItemSpacing="6">
-
-                    <StackPanel Orientation="Horizontal">
-                        <TextBox Width="200" Height="26" VerticalContentAlignment="Center"
-                                 Text="This is a filter"/>
-                        <CheckBox Content="Option A" VerticalAlignment="Center" Margin="12,0,12,0"/>
-                        <CheckBox Content="Option B" VerticalAlignment="Center"/>
-                    </StackPanel>
-
-                    <Button Margin="5" Padding="8,4" 
-                                ToolTip="Import data">
-                        <StackPanel Orientation="Horizontal">
-                            <Image Source="/Images/import_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                            <TextBlock Text="Import" Margin="6,0,0,0" VerticalAlignment="Center"
-                                           Visibility="{Binding ActualWidth, ElementName=Root,
-                                    Converter={StaticResource WidthToVis},
-                                    ConverterParameter=600}"/>
-                        </StackPanel>
-                    </Button>
-                    <Button Margin="5" Padding="8,4" ToolTip="Export data">
-                        <StackPanel Orientation="Horizontal">
-                            <Image Source="/Images/export_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                            <TextBlock Text="Export" Margin="6,0,0,0" VerticalAlignment="Center"
-                                           Visibility="{Binding ActualWidth, ElementName=Root,
-                                    Converter={StaticResource WidthToVis},
-                                    ConverterParameter=600}"/>
-                        </StackPanel>
-                    </Button>
-                    <Button Margin="5" Padding="8,4">
-                        <StackPanel Orientation="Horizontal" 
-                                        ToolTip="Delete data">
-                            <Image Source="/Images/delete_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                            <TextBlock Text="Delete" Margin="6,0,0,0" VerticalAlignment="Center"
-                                           Visibility="{Binding ActualWidth, ElementName=Root,
-                                    Converter={StaticResource WidthToVis},
-                                    ConverterParameter=600}"/>
-                        </StackPanel>
-                    </Button>
-                    <Button Margin="5" Padding="8,4"
-                            ToolTip="Create data">
-                        <StackPanel Orientation="Horizontal">
-                            <Image Source="/Images/create_32.png" Width="16" Height="16"
-                                    RenderOptions.BitmapScalingMode="HighQuality"/>
-                            <TextBlock Text="Create" Margin="6,0,0,0" VerticalAlignment="Center" 
-                                        Visibility="{Binding ActualWidth, ElementName=Root,
-                                Converter={StaticResource WidthToVis},
-                                ConverterParameter=600}"/>
-                        </StackPanel>
-                    </Button>
-
-                </local:AdaptiveToolbarPanel>
-            </TabItem>
-
-            <TabItem Header="StackPanel 5">
+            <TabItem Header="StackPanel move buttons II">
                 <TabItem.Resources>
                     <Style x:Key="ToolbarButton" TargetType="Button">
                         <Setter Property="Padding"  Value="8,0"/>
