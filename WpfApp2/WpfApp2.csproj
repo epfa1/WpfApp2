@@ -9,14 +9,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="Images\add_32.png" />
     <None Remove="Images\delete_32.png" />
     <None Remove="Images\export_32.png" />
     <None Remove="Images\import_32.png" />
   </ItemGroup>
 
   <ItemGroup>
-    <Resource Include="Images\add_32.png">
+    <Resource Include="Images\create_32.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Images\delete_32.png">
