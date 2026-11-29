@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:WpfApp2"
         mc:Ignorable="d"
         x:Name="Root"
-        Title="MainWindow" Height="450" Width="800" MinWidth="400">
+        Title="MainWindow" Height="450" Width="800" MinWidth="440">
     <Window.Resources>
         <local:WidthToVisibilityConverter x:Key="WidthToVis"/>
         <local:AdaptiveToolbarPanel x:Key="AdaptiveToolbarPanel"/>
@@ -16,8 +16,8 @@
             <TabItem Header="DockPanel">
                 <Grid>
                     <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="300*" />
-                        <ColumnDefinition Width="500*" />
+                        <ColumnDefinition Width="320*" />
+                        <ColumnDefinition Width="480*" />
                     </Grid.ColumnDefinitions>
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
@@ -25,38 +25,34 @@
                     </Grid.RowDefinitions>
                     <DockPanel Grid.Row="2" Grid.Column="0" Grid.RowSpan="2" 
                                FlowDirection="LeftToRight">
-                        <TextBox  Margin="5" Width="140" Text="This is a filter" />
-                        <CheckBox Margin="5" Content="CB 1" />
-                        <CheckBox Margin="5" Content="CB 2" />
+                        <TextBox Text="This is a filter" Style="{StaticResource ToolbarTextBox}"/>
+                        <CheckBox Content="Option A" Style="{StaticResource ToolbarCheckBox}"/>
+                        <CheckBox Content="Option B" Style="{StaticResource ToolbarCheckBox}"/>
                     </DockPanel>
                     <DockPanel Grid.Row="2" Grid.Column="1" Grid.RowSpan="2" 
                                FlowDirection="RightToLeft">
-                        <Button Margin="5" Padding="8,4"  Width="100">
+                        <Button Style="{StaticResource ToolbarButton}" >
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/create_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Create" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <Image Source="/Images/create_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Create" Style="{StaticResource ToolbarText}"/>
                             </StackPanel>
                         </Button>
-                        <Button Margin="5" Padding="8,4" Width="100">
+                        <Button Style="{StaticResource ToolbarButton}" >
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/delete_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Delete" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <Image Source="/Images/delete_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Delete" Style="{StaticResource ToolbarText}"/>
                             </StackPanel>
                         </Button>
-                        <Button Margin="5" Padding="8,4" Width="100">
+                        <Button Style="{StaticResource ToolbarButton}" >
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/export_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Export" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <Image Source="/Images/export_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Export" Style="{StaticResource ToolbarText}"/>
                             </StackPanel>
                         </Button>
-                        <Button Margin="5" Padding="8,4" Width="100">
+                        <Button Style="{StaticResource ToolbarButton}" >
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/import_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Import" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <Image Source="/Images/import_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Import" Style="{StaticResource ToolbarText}"/>
                             </StackPanel>
                         </Button>
                     </DockPanel>
@@ -66,47 +62,41 @@
             <TabItem Header="WrapPanel">
                 <Grid>
                     <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="300*" />
-                        <ColumnDefinition Width="500*" />
+                        <ColumnDefinition Width="320*" />
+                        <ColumnDefinition Width="480*" />
                     </Grid.ColumnDefinitions>
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
                         <RowDefinition Height="Auto" />
                     </Grid.RowDefinitions>
-
                     <WrapPanel Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" FlowDirection="LeftToRight">
-                        <TextBox  Margin="5" Width="140" Text="This is a filter" />
-                        <CheckBox Margin="5" Content="CB 5" />
-                        <CheckBox Margin="5" Content="CB 6" />
+                        <TextBox Text="This is a filter" Style="{StaticResource ToolbarTextBox}"/>
+                        <CheckBox Content="Option A" Style="{StaticResource ToolbarCheckBox}"/>
+                        <CheckBox Content="Option B" Style="{StaticResource ToolbarCheckBox}"/>
                     </WrapPanel>
-                    
                     <WrapPanel Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" FlowDirection="RightToLeft">
-                        <Button Margin="5" Padding="8,4">
+                        <Button Style="{StaticResource ToolbarButton}" >
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/create_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Create" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <Image Source="/Images/create_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Create" Style="{StaticResource ToolbarText}"/>
                             </StackPanel>
                         </Button>
-                        <Button Margin="5" Padding="8,4">
+                        <Button Style="{StaticResource ToolbarButton}" >
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/delete_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Delete" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <Image Source="/Images/delete_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Delete" Style="{StaticResource ToolbarText}"/>
                             </StackPanel>
                         </Button>
-                        <Button Margin="5" Padding="8,4">
+                        <Button Style="{StaticResource ToolbarButton}" >
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/export_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Export" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <Image Source="/Images/export_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Export" Style="{StaticResource ToolbarText}"/>
                             </StackPanel>
                         </Button>
-                        <Button Margin="5" Padding="8,4">
+                        <Button Style="{StaticResource ToolbarButton}" >
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/import_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Import" Margin="6,0,0,0" VerticalAlignment="Center"/>
+                                <Image Source="/Images/import_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Import" Style="{StaticResource ToolbarText}"/>
                             </StackPanel>
                         </Button>
                     </WrapPanel>
@@ -116,76 +106,61 @@
             <TabItem Header="WrapPanel hide button text when narrow">
                 <Grid>
                     <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="300*" />
-                        <ColumnDefinition Width="500*" />
+                        <ColumnDefinition Width="320*" />
+                        <ColumnDefinition Width="480*" />
                     </Grid.ColumnDefinitions>
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
                         <RowDefinition Height="Auto" />
                     </Grid.RowDefinitions>
-
                     <WrapPanel Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" FlowDirection="LeftToRight">
-                        <TextBox  Margin="5" Width="140" Text="This is a filter" />
-                        <CheckBox Margin="5" Content="CB 7" />
-                        <CheckBox Margin="5" Content="CB 8" />
+                            <TextBox Text="This is a filter" Style="{StaticResource ToolbarTextBox}"/>
+                            <CheckBox Content="Option A" Style="{StaticResource ToolbarCheckBox}"/>
+                            <CheckBox Content="Option B" Style="{StaticResource ToolbarCheckBox}"/>
                     </WrapPanel>
                     <WrapPanel Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" FlowDirection="RightToLeft">
-                       
-                        <Button Margin="5" Padding="8,4"
-                                ToolTip="Create data">
+                        <Button Style="{StaticResource ToolbarButton}" ToolTip="Create data">
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/create_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Create" Margin="6,0,0,0" VerticalAlignment="Center" 
-                                           Visibility="{Binding ActualWidth, ElementName=Root,
-                                    Converter={StaticResource WidthToVis},
-                                    ConverterParameter=600}"/>
-
-                            </StackPanel>
-                        </Button>
-                        
-                        <Button Margin="5" Padding="8,4">
-                            <StackPanel Orientation="Horizontal" 
-                                        ToolTip="Delete data">
-                                <Image Source="/Images/delete_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Delete" Margin="6,0,0,0" VerticalAlignment="Center"
+                                <Image Source="/Images/create_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Create" Style="{StaticResource ToolbarText}"
                                            Visibility="{Binding ActualWidth, ElementName=Root,
                                     Converter={StaticResource WidthToVis},
                                     ConverterParameter=600}"/>
                             </StackPanel>
                         </Button>
-                        
-                        <Button Margin="5" Padding="8,4" ToolTip="Export data">
+                        <Button Style="{StaticResource ToolbarButton}" ToolTip="Delete data">
+                            <StackPanel Orientation="Horizontal" >
+                                <Image Source="/Images/delete_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Delete" Style="{StaticResource ToolbarText}"
+                                           Visibility="{Binding ActualWidth, ElementName=Root,
+                                    Converter={StaticResource WidthToVis},
+                                    ConverterParameter=600}"/>
+                            </StackPanel>
+                        </Button>
+                        <Button Style="{StaticResource ToolbarButton}" ToolTip="Export data">
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/export_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Export" Margin="6,0,0,0" VerticalAlignment="Center"
+                                <Image Source="/Images/export_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Export" Style="{StaticResource ToolbarText}"
                                            Visibility="{Binding ActualWidth, ElementName=Root,
                                     Converter={StaticResource WidthToVis},
                                     ConverterParameter=600}"/>
                             </StackPanel>
                         </Button>
-                        
-                        <Button Margin="5" Padding="8,4" 
-                                ToolTip="Import data">
+                        <Button Style="{StaticResource ToolbarButton}" ToolTip="Import data">
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/import_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Import" Margin="6,0,0,0" VerticalAlignment="Center"
+                                <Image Source="/Images/import_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Import" Style="{StaticResource ToolbarText}"
                                            Visibility="{Binding ActualWidth, ElementName=Root,
                                     Converter={StaticResource WidthToVis},
                                     ConverterParameter=600}"/>
                             </StackPanel>
                         </Button>
-                        
                     </WrapPanel>
                 </Grid>
             </TabItem>
-            
-            <TabItem Header="StackPanel move buttons I">
-                <local:AdaptiveToolbarPanel Margin="6" VerticalAlignment="Top" Spacing="6">
 
+            <TabItem Header="AdaptiveToolbarPanel move buttons I">
+                <local:AdaptiveToolbarPanel Margin="6" VerticalAlignment="Top" Spacing="6">
                     <!-- Left section: minimum width at which wrapping begins -->
                     <Grid MinWidth="300">
                         <Grid.ColumnDefinitions>
@@ -193,56 +168,43 @@
                             <ColumnDefinition Width="Auto"/>
                         </Grid.ColumnDefinitions>
                         <StackPanel Orientation="Horizontal">
-                            <TextBox Width="200" Height="26" VerticalContentAlignment="Center"
-                                     Text="This is a filter"/>
-                            <CheckBox Content="Option A" VerticalAlignment="Center" Margin="12,0,12,0"/>
-                            <CheckBox Content="Option B" VerticalAlignment="Center"/>
+                            <TextBox Text="This is a filter" Style="{StaticResource ToolbarTextBox}"/>
+                            <CheckBox Content="Option A" Style="{StaticResource ToolbarCheckBox}"/>
+                            <CheckBox Content="Option B" Style="{StaticResource ToolbarCheckBox}"/>
                         </StackPanel>
                     </Grid>
-
-                    <!-- Right section: buttons (style with Margin 6,0,0,0 as before) -->
                     <StackPanel Orientation="Horizontal" FlowDirection="RightToLeft">
-                        <Button Margin="5" Padding="8,4"
-                                ToolTip="Create data">
+                        <Button Style="{StaticResource ToolbarButton}" ToolTip="Create data">
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/create_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Create" Margin="6,0,0,0" VerticalAlignment="Center" 
+                                <Image Source="/Images/create_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Create" Style="{StaticResource ToolbarText}"
                                            Visibility="{Binding ActualWidth, ElementName=Root,
                                     Converter={StaticResource WidthToVis},
                                     ConverterParameter=600}"/>
                             </StackPanel>
                         </Button>
-
-                        <Button Margin="5" Padding="8,4">
-                            <StackPanel Orientation="Horizontal" 
-                                        ToolTip="Delete data">
-                                <Image Source="/Images/delete_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Delete" Margin="6,0,0,0" VerticalAlignment="Center"
+                        <Button Style="{StaticResource ToolbarButton}" ToolTip="Delete data">
+                            <StackPanel Orientation="Horizontal">
+                                <Image Source="/Images/delete_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Delete" Style="{StaticResource ToolbarText}"
                                            Visibility="{Binding ActualWidth, ElementName=Root,
                                     Converter={StaticResource WidthToVis},
                                     ConverterParameter=600}"/>
                             </StackPanel>
                         </Button>
-
-                        <Button Margin="5" Padding="8,4" ToolTip="Export data">
+                        <Button Style="{StaticResource ToolbarButton}" ToolTip="Export data">
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/export_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Export" Margin="6,0,0,0" VerticalAlignment="Center"
+                                <Image Source="/Images/export_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Export" Style="{StaticResource ToolbarText}"
                                            Visibility="{Binding ActualWidth, ElementName=Root,
                                     Converter={StaticResource WidthToVis},
                                     ConverterParameter=600}"/>
                             </StackPanel>
                         </Button>
-
-                        <Button Margin="5" Padding="8,4" 
-                                ToolTip="Import data">
+                        <Button Style="{StaticResource ToolbarButton}" ToolTip="Import data">
                             <StackPanel Orientation="Horizontal">
-                                <Image Source="/Images/import_32.png" Width="16" Height="16"
-                                       RenderOptions.BitmapScalingMode="HighQuality"/>
-                                <TextBlock Text="Import" Margin="6,0,0,0" VerticalAlignment="Center"
+                                <Image Source="/Images/import_32.png" Style="{StaticResource ToolbarIcon}"/>
+                                <TextBlock Text="Import" Style="{StaticResource ToolbarText}"
                                            Visibility="{Binding ActualWidth, ElementName=Root,
                                     Converter={StaticResource WidthToVis},
                                     ConverterParameter=600}"/>
@@ -252,83 +214,39 @@
                 </local:AdaptiveToolbarPanel>
             </TabItem>
 
-            <TabItem Header="StackPanel move buttons II">
-                <TabItem.Resources>
-                    <Style x:Key="ToolbarButton" TargetType="Button">
-                        <Setter Property="Padding"  Value="8,0"/>
-                        <Setter Property="Height"   Value="26"/>
-                        <Setter Property="MinWidth" Value="80"/>
-                        <Style.Triggers>
-                            <Trigger Property="local:AdaptiveToolbarPanel.IsCompact" Value="True">
-                                <Setter Property="MinWidth" Value="32"/>
-                                <Setter Property="Padding"  Value="6,0"/>
-                            </Trigger>
-                        </Style.Triggers>
-                    </Style>
-
-                    <Style x:Key="ToolbarIcon" TargetType="Image">
-                        <Setter Property="Width"  Value="16"/>
-                        <Setter Property="Height" Value="16"/>
-                        <Setter Property="Margin" Value="0,0,6,0"/>
-                        <Setter Property="RenderOptions.BitmapScalingMode" Value="HighQuality"/>
-                        <Style.Triggers>
-                            <Trigger Property="local:AdaptiveToolbarPanel.IsCompact" Value="True">
-                                <Setter Property="Margin" Value="0"/>
-                            </Trigger>
-                        </Style.Triggers>
-                    </Style>
-
-                    <Style x:Key="ToolbarText" TargetType="TextBlock">
-                        <Setter Property="VerticalAlignment" Value="Center"/>
-                        <Style.Triggers>
-                            <Trigger Property="local:AdaptiveToolbarPanel.IsCompact" Value="True">
-                                <Setter Property="Visibility" Value="Collapsed"/>
-                            </Trigger>
-                        </Style.Triggers>
-                    </Style>
-                </TabItem.Resources>
-
-                <local:AdaptiveToolbarPanel Margin="6" VerticalAlignment="Top"
-                                Spacing="6" ItemSpacing="6">
-
+            <TabItem Header="AdaptiveToolbarPanel move buttons II">
+                <local:AdaptiveToolbarPanel Margin="6" VerticalAlignment="Top" Spacing="6" ItemSpacing="6">
                     <StackPanel Orientation="Horizontal">
-                        <TextBox Width="200" Height="26" VerticalContentAlignment="Center"
-                     Text="This is a filter"/>
-                        <CheckBox Content="Option A" VerticalAlignment="Center" Margin="12,0,12,0"/>
-                        <CheckBox Content="Option B" VerticalAlignment="Center"/>
+                        <TextBox Text="This is a filter" Style="{StaticResource ToolbarTextBox}"/>
+                        <CheckBox Content="Option A" Style="{StaticResource ToolbarCheckBox}" />
+                        <CheckBox Content="Option B" Style="{StaticResource ToolbarCheckBox}" />
                     </StackPanel>
-
                     <Button Style="{StaticResource ToolbarButton}" ToolTip="Import data">
                         <StackPanel Orientation="Horizontal">
                             <Image Source="/Images/import_32.png" Style="{StaticResource ToolbarIcon}"/>
                             <TextBlock Text="Import" Style="{StaticResource ToolbarText}"/>
                         </StackPanel>
                     </Button>
-
                     <Button Style="{StaticResource ToolbarButton}" ToolTip="Export data">
                         <StackPanel Orientation="Horizontal">
                             <Image Source="/Images/export_32.png" Style="{StaticResource ToolbarIcon}"/>
                             <TextBlock Text="Export" Style="{StaticResource ToolbarText}"/>
                         </StackPanel>
                     </Button>
-
                     <Button Style="{StaticResource ToolbarButton}" ToolTip="Delete data">
                         <StackPanel Orientation="Horizontal">
                             <Image Source="/Images/delete_32.png" Style="{StaticResource ToolbarIcon}"/>
                             <TextBlock Text="Delete" Style="{StaticResource ToolbarText}"/>
                         </StackPanel>
                     </Button>
-
                     <Button Style="{StaticResource ToolbarButton}" ToolTip="Create data">
                         <StackPanel Orientation="Horizontal">
                             <Image Source="/Images/create_32.png" Style="{StaticResource ToolbarIcon}"/>
                             <TextBlock Text="Create" Style="{StaticResource ToolbarText}"/>
                         </StackPanel>
                     </Button>
-
                 </local:AdaptiveToolbarPanel>
             </TabItem>
-
         </TabControl>
     </Grid>
 </Window>
